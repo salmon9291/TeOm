@@ -36,7 +36,7 @@ export default function Home() {
 
           <div className="flex justify-center gap-8 pt-4">
             <a
-              href="https://replit.com"
+              href="https://replit.com/@a_augusto17"
               target="_blank"
               rel="noopener noreferrer"
               className="flex flex-col items-center gap-2 hover:opacity-80 transition-opacity"
