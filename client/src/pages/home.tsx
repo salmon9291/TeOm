@@ -1,18 +1,16 @@
 
 import { useState } from "react";
-import { useLocation } from "wouter";
 import { Search } from "lucide-react";
 import { Input } from "@/components/ui/input";
-import { Button } from "@/components/ui/button";
 
 export default function Home() {
   const [searchQuery, setSearchQuery] = useState("");
-  const [, setLocation] = useLocation();
 
   const handleSearch = (e: React.FormEvent) => {
     e.preventDefault();
     if (searchQuery.trim()) {
-      setLocation(`/search?q=${encodeURIComponent(searchQuery)}`);
+      // Redirigir a Google Search
+      window.location.href = `https://www.google.com/search?q=${encodeURIComponent(searchQuery)}`;
     }
   };
 
