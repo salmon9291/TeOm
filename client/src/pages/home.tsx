@@ -37,7 +37,9 @@ export default function Home() {
           <div className="flex justify-center gap-8 pt-4">
             <a
               href="https://replit.com"
-              className="flex flex-col items-center gap-2 hover:opacity-80"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex flex-col items-center gap-2 hover:opacity-80 transition-opacity"
             >
               <div className="w-16 h-16 rounded-xl bg-white flex items-center justify-center">
                 <span className="text-2xl">🔧</span>
@@ -46,8 +48,10 @@ export default function Home() {
             </a>
 
             <a
-              href="https://github.com"
-              className="flex flex-col items-center gap-2 hover:opacity-80"
+              href="https://github.com/a_augusto17"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex flex-col items-center gap-2 hover:opacity-80 transition-opacity"
             >
               <div className="w-16 h-16 rounded-xl bg-white flex items-center justify-center">
                 <span className="text-2xl">💻</span>
@@ -56,15 +60,10 @@ export default function Home() {
             </a>
 
             <a
-              href="instagram://user?username=a_augusto17"
-              onClick={(e) => {
-                e.preventDefault();
-                window.location.href = "instagram://user?username=a_augusto17";
-                setTimeout(() => {
-                  window.location.href = "https://www.instagram.com/a_augusto17";
-                }, 1000);
-              }}
-              className="flex flex-col items-center gap-2 hover:opacity-80"
+              href="https://www.instagram.com/a_augusto17"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex flex-col items-center gap-2 hover:opacity-80 transition-opacity"
             >
               <div className="w-16 h-16 rounded-xl bg-white flex items-center justify-center">
                 <span className="text-2xl">📸</span>
