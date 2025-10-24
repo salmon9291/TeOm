@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Search } from "lucide-react";
 import { Input } from "@/components/ui/input";
+import { SiReplit, SiGithub, SiInstagram } from "react-icons/si";
 
 export default function Home() {
   const [searchQuery, setSearchQuery] = useState("");
@@ -42,7 +43,7 @@ export default function Home() {
               className="flex flex-col items-center gap-2 hover:opacity-80 transition-opacity"
             >
               <div className="w-16 h-16 rounded-xl bg-white flex items-center justify-center">
-                <span className="text-2xl">🔧</span>
+                <SiReplit className="text-3xl text-orange-500" />
               </div>
               <span className="text-sm text-gray-300">Replit</span>
             </a>
@@ -54,7 +55,7 @@ export default function Home() {
               className="flex flex-col items-center gap-2 hover:opacity-80 transition-opacity"
             >
               <div className="w-16 h-16 rounded-xl bg-white flex items-center justify-center">
-                <span className="text-2xl">💻</span>
+                <SiGithub className="text-3xl text-black" />
               </div>
               <span className="text-sm text-gray-300">GitHub</span>
             </a>
@@ -66,7 +67,7 @@ export default function Home() {
               className="flex flex-col items-center gap-2 hover:opacity-80 transition-opacity"
             >
               <div className="w-16 h-16 rounded-xl bg-white flex items-center justify-center">
-                <span className="text-2xl">📸</span>
+                <SiInstagram className="text-3xl text-pink-600" />
               </div>
               <span className="text-sm text-gray-300">Instagram</span>
             </a>
